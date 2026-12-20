@@ -1,0 +1,26 @@
+{
+  "beschreibung": "StairBox Control (Neubau): StairBox verbinden, Stufen messen, Aufträge senden – Windows 10/11 und Windows 7",
+  "tester_text": "Bitte mit einer StairBox testen: Wird die Box automatisch gefunden, stimmt die 360°-Prüfung, passen gemessene Stufen zur Kontrollschablone? Das Programm aktualisiert sich selbst.",
+  "links": [
+    {
+      "name": "📘 Kurzanleitung",
+      "url": "https://github.com/tinoknopp-rgb/StairBoxControlNeu-Updates#readme",
+      "info": "Download und Updates"
+    },
+    {
+      "name": "💻 Windows 10/11",
+      "url": "https://github.com/tinoknopp-rgb/StairBoxControlNeu-Updates/releases/latest/download/StairBoxControlNeu.zip",
+      "info": "Immer die neueste Version"
+    },
+    {
+      "name": "💻 Windows 7",
+      "url": "https://github.com/tinoknopp-rgb/StairBoxControlNeu-Updates/releases/latest/download/StairBoxControlNeu-Windows7.zip",
+      "info": "Braucht .NET Framework 4.8"
+    },
+    {
+      "name": "📋 Alle Versionen",
+      "url": "https://github.com/tinoknopp-rgb/StairBoxControlNeu-Updates/releases",
+      "info": "Versionshistorie"
+    }
+  ]
+}
